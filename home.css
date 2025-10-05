@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+}
+
+nav {
+  height: 70px;
+  width: 100%;
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  border-radius: 10px 0px;
+  padding: 0 20px;
+}
+
+#head {
+  font-size: 34px;
+  margin-right: auto; 
+  font-family: Arial, Helvetica, sans-serif;
+}
+#head::first-letter{
+  color: red;
+}
+
+nav a {
+  font-size: 18px;
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+#icon{
+  background-color: white;
+  color: black;
+  padding: 8px;
+  font-size: 20px;
+}
+
+#home,#about{
+  font-size: 28px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-left: 150px;
+  text-decoration: none;
+  color: white;
+}
+
+#searchProduct {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  height: 100%;
+  width: 320px;
+  background-color: white;
+}
+#searchProduct::placeholder{
+  font-size: 15px;
+}
+#home:hover{
+  text-decoration: underline;
+}
+#about:hover{
+  text-decoration: underline;
+  text-overflow: clip;
+}
+#cart {
+  margin-left: auto;
+  font-size: 25px;
+  padding-top:5px ;
+}
+
+/* Body */
+body {
+  background: beige;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+#containerBox {
+  margin: 30px 0px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Card */
+main.product-card {
+  width: 300px;
+  min-height: 650px;  
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+}
+#main{
+  border: 2px solid black;
+  padding: 10px;
+  box-shadow: 2px 2px 7px gray;
+  border-radius: 0px 20px;
+  background-image: linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%)
+}
+/* Product image */
+.prodImage {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.prodImage img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Title */
+.title {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* Rating */
+.rating {
+  font-size: 16px;
+  color: #555;
+  text-align: center;
+}
+
+/* Price + button */
+.pricebox {
+  margin-top: 10px; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: green;
+}
+
+.view {
+  background: black;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
